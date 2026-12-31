@@ -2,6 +2,10 @@
 
 An interactive atlas of domestic migration between Denmark’s municipalities. It connects questions to verifiable numbers: where movers go, which places gain or lose, and which municipalities exchange many movers with one another.
 
+**40-second demo** · In 2025, moves from Aarhus to Copenhagen outnumbered moves in the opposite direction by 891. How did Aarhus still record Denmark’s largest net gain from domestic moves? Explore the routes and compare age groups.
+
+https://github.com/user-attachments/assets/75f3badd-a228-4f10-8d9a-52f30e104179
+
 ## What is included
 
 - All published FLY66 years, **2006–2025**: 98 municipalities and Christiansø.
